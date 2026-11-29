@@ -96,6 +96,7 @@ in
           root = {
             type = "zfs_fs";
             mountpoint = "/mnt/data";
+            options.canmount = "noauto";
           };
         };
       };
