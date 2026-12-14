@@ -1,6 +1,7 @@
 { config, ... }:
 {
   imports = [
+    ./bazarr.nix
     ./caddy.nix
     ./hd-idle.nix
     ./plex.nix
@@ -13,6 +14,7 @@
   ];
 
   users.groups.services.members = with config.services; [
+    bazarr.user
     plex.user
     radarr.user
     sabnzbd.user

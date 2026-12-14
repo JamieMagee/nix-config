@@ -22,7 +22,7 @@
   environment.persistence."/persist" = {
     hideMounts = true;
 
-    # Service-specific persistence (plex, sonarr, radarr, sabnzbd, prowlarr,
+    # Service-specific persistence (bazarr, plex, sonarr, radarr, sabnzbd, prowlarr,
     # tautulli, caddy, recyclarr, /mnt/downloads) is declared alongside each
     # service module under ./services/. Only host-wide system state lives here.
     directories = [
