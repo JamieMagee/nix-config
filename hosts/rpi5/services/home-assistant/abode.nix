@@ -482,8 +482,29 @@ in
               at = "sensor.jamie_pixel_8a_next_alarm";
               id = "jamie";
             }
+            # Android sometimes advances the next alarm sensor a few seconds
+            # before the alarm rings, which cancels the time trigger above.
+            {
+              trigger = "state";
+              entity_id = "sensor.kat_pixel_8a_next_alarm";
+              id = "kat";
+            }
+            {
+              trigger = "state";
+              entity_id = "sensor.jamie_pixel_8a_next_alarm";
+              id = "jamie";
+            }
           ];
           conditions = [
+            {
+              condition = "template";
+              value_template = ''
+                {{ trigger.platform != 'state' or (
+                     trigger.from_state is not none and
+                     trigger.from_state.state != trigger.to_state.state and
+                     as_datetime(trigger.from_state.state) is not none and
+                     (as_datetime(trigger.from_state.state) - now()).total_seconds() | abs < 90) }}'';
+            }
             {
               condition = "template";
               value_template = "{{ is_state('person.' ~ trigger.id, 'home') }}";
