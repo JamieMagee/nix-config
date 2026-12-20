@@ -19,8 +19,9 @@
         displayname = "Eweka";
         name = "news.eweka.nl";
         host = "news.eweka.nl";
-        port = 443;
+        port = 563;
         connections = 50;
+        pipelining_requests = 4;
         use_ssl = true;
         ssl_verify = "strict";
       };
