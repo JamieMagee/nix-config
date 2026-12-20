@@ -6,6 +6,8 @@
     allowConfigWrite = true;
     settings = {
       misc = {
+        # SABnzbd's v5 migration resets pipelining_requests to 1.
+        config_conversion_version = 5;
         complete_dir = "/mnt/downloads/complete";
         download_dir = "/mnt/downloads/incomplete";
         permissions = "0770";
