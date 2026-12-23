@@ -9,7 +9,7 @@
       globalConfig = {
         tools = {
           ruby = [
-            "4.0.5"
+            "4.0.10"
           ];
         };
         settings = {
