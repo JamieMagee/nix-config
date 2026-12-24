@@ -37,6 +37,7 @@
       "androidtv_remote"
       "august"
       "cast"
+      "eufylife_ble" # Dependency for auto-discovery via ESPHome BLE advertisements
       "google_translate"
       "govee_ble" # Dependency for auto-discovery via ESPHome BLE advertisements
       "homeassistant_hardware"
@@ -46,6 +47,7 @@
       "ibeacon" # Dependency for auto-discovery via ESPHome BLE advertisements
       "isal"
       "kegtron" # Dependency for auto-discovery via ESPHome BLE advertisements
+      "led_ble" # Dependency for auto-discovery via ESPHome BLE advertisements
       "met"
       "mqtt"
       "notify"
@@ -57,10 +59,12 @@
       "roborock"
       "roomba"
       "sabnzbd"
+      "schlage" # Dependency for auto-discovery via ESPHome BLE advertisements
       "sonarr"
       "specialized_turbo"
       "spotify"
       "switchbot" # Dependency for auto-discovery via ESPHome BLE advertisements
+      "xiaomi_ble" # Dependency for auto-discovery via ESPHome BLE advertisements
       "yalexs_ble"
       "zeroconf"
     ];
